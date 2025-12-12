@@ -13,10 +13,12 @@ public class Authentication {
 
       Scanner  sc  = new Scanner (System.in);
       
+      
+      
       public static boolean isValidBank(User user)
       {
     	  
-    	  
+    	  System.out.println("You are in Authentication !");
     	  
     	  return false ;
       }
